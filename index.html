@@ -572,6 +572,29 @@
   }
 }
 
+
+/* === MOBİL BANNER GÖRSEL KUTUSU (KIRPMADAN SIĞDIR) === */
+@media (max-width:600px){
+  /* Sol görsel alanını sabit kutu yüksekliğine zorla */
+  #product-modal-root > div > div > div:first-child{
+    flex: 0 0 240px !important;
+    height: 240px !important;
+    width: 100% !important;
+    background: #fff;
+    overflow: hidden;
+  }
+  /* Görselin kendisi: kırpmadan, kutuya sığdır */
+  #product-modal-root > div > div > div:first-child > img{
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    background: #f9f9f9;
+    border-radius: 10px;
+    padding: 8px;
+    display: block;
+  }
+}
+
 </style>
 
 </head>
